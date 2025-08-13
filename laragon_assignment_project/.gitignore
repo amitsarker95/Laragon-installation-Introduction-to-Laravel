@@ -1,0 +1,51 @@
+# Dependencies
+/vendor
+/node_modules
+
+# Laravel specific
+/public/storage
+/storage/*.key
+/storage/app/public
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/testing/*
+/storage/framework/views/*
+/bootstrap/cache
+
+# Build files
+/public/build
+/public/hot
+
+# Laravel Environment Files
+.env
+.env.backup
+.env.production
+.env.*.php
+.env.*.bak
+
+# PHPUnit
+.phpunit.result.cache
+.phpunit.cache
+
+# Homestead
+Homestead.json
+Homestead.yaml
+
+# Auth config
+auth.json
+
+# IDE & Editor files
+.idea
+.vscode
+.fleet
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# NPM/Yarn logs
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
